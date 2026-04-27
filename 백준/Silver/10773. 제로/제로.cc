@@ -5,7 +5,7 @@ int main() {
     
     int k;
     int num[100001] = {0};
-    long long sum = 0;
+    int sum = 0;
     int top = 0;
     int x;
 
@@ -27,7 +27,7 @@ int main() {
         sum += num[i];
     }
 
-    printf("%lld\n", sum);
+    printf("%d\n", sum);
 
     return 0;
 }
