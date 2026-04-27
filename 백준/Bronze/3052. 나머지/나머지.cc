@@ -1,27 +1,22 @@
-#include <iostream>
-#include <vector>
-
-using namespace std;
-
-void solve() {
-    int n = 10;
-    vector<int> cnt(42, 0);
-    while(n--) {
-        int t; cin >> t;
-        cnt[t % 42]++;
+#include <stdio.h>
+int main(void)
+{
+    int num[10];
+    int r[42] = {0};
+    int count = 0;
+    
+    for (int i = 0; i < 10; i++) {
+        scanf("%d", &num[i]);
+        int mod = num[i] % 42;
+        r[mod] = 1;
     }
     
-    int ans = 0;
     for (int i = 0; i < 42; i++) {
-        if(cnt[i] >= 1) {
-            ans++;
+        if (r[i] == 1) {
+            count++;
         }
     }
+    printf("%d", count);
     
-    cout << ans << endl;
-}
-
-int main() {
-    solve();
     return 0;
 }
